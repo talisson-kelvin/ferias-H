@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heloísa | Retrospectiva Caótica Fofa</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts / Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a71c89be62.js" crossorigin="anonymous"></script>
+
+    <!-- Seu CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO -->
+<div id="intro-screen" class="intro-bg star-cursor">
+    <div class="flex flex-col items-center justify-center p-8 text-center max-w-sm w-full">
+        
+        <!-- Avatar -->
+        <div id="character-avatar" class="transition-opacity duration-500 mb-6 p-4">
+            <svg class="w-24 h-24 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <circle cx="12" cy="12" r="10" class="text-white fill-current" />
+                <path d="M8 9s1.5 1 4 1 4-1 4-1" class="text-pink-500 stroke-current" stroke-width="2" stroke-linecap="round" />
+                <circle cx="9" cy="10" r="1" fill="#FDE68A" />
+                <circle cx="15" cy="10" r="1" fill="#FDE68A" />
+                <path d="M8 15h8" class="text-blue-500 stroke-current" stroke-width="2" stroke-linecap="round" />
+            </svg>
+        </div>
+
+        <!-- Balão -->
+        <div class="bg-white p-6 rounded-3xl shadow-xl border-2 border-blue-300 mb-8 w-full">
+            <p id="dialogue-text" class="text-main-text text-lg font-medium"></p>
+        </div>
+
+        <!-- Botão -->
+        <button id="next-button"
+            class="bg-blue-400 hover:bg-blue-500 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 transform star-cursor">
+            Próximo
+        </button>
+    </div>
+</div>
+
+
+<!-- MAIN CONTENT -->
+<div id="main-container" class="container-main min-h-screen pt-12 opacity-0 star-cursor">
+
+    <main class="max-w-4xl mx-auto px-4">
+
+        <!-- Cabeçalho -->
+        <header class="bg-white p-8 rounded-3xl shadow-2xl mb-12 border-b-4 border-yellow-400">
+            <h1 class="text-6xl font-extrabold text-pink-500 tracking-tight">HELOÍSA</h1>
+            <p class="text-xl font-light text-main-text mt-2 border-b border-gray-200 pb-4">
+                "Seu jeito deixa qualquer dia mais colorido."
+            </p>
+            <p class="text-sm text-gray-500 mt-4">Retrospectiva dos últimos 6 meses</p>
+        </header>
+
+        <!-- MENU -->
+        <nav class="flex justify-center flex-wrap gap-2 mb-10">
+            <a href="#quem" class="menu-btn pink">Quem Você Foi</a>
+            <a href="#momentos" class="menu-btn blue">Momentos Marcantes</a>
+            <a href="#retrospectiva" class="menu-btn yellow">Linha do Tempo</a>
+            <a href="#mensagem" class="menu-btn lilac">Mensagem</a>
+        </nav>
+
+        <!-- QUEM VOCÊ FOI -->
+        <section id="quem" class="mb-16 p-6 rounded-card bounce-hover">
+            <h2 class="section-title pink">Quem você foi nesses meses</h2>
+
+            <div class="flex flex-col md:flex-row items-center gap-6">
+                <div class="flex-shrink-0 sticker-frame p-2 bg-pink-100 rounded-lg">
+                    <span class="text-7xl">✨</span>
+                </div>
+
+                <div>
+                    <p class="text-lg mb-4 text-main-text">
+                        Foi rápido entender que com você não existe tédio. Uma mistura de fofura com caos controlado — perfeito.
+                    </p>
+
+                    <!-- TAGS -->
+                    <div id="tags-container" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MOMENTOS -->
+        <section id="momentos" class="mb-16">
+            <h2 class="section-title centered">Momentos Marcantes</h2>
+            <div id="moments-container" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+        </section>
+
+        <!-- VOCÊ TROUXE / EU APRENDI -->
+        <section id="marcaram" class="mb-16 bg-white p-8 rounded-3xl border-t-4 border-yellow-400">
+            <h2 class="section-title centered">Coisas que marcaram no nosso espelho</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <div>
+                    <h3 class="sub-title pink">🎁 Você trouxe</h3>
+                    <ul id="brought-container" class="space-y-3"></ul>
+                </div>
+
+                <div>
+                    <h3 class="sub-title blue">💡 Eu aprendi</h3>
+                    <ul id="learned-container" class="space-y-3"></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOP 5 -->
+        <section id="top5" class="mb-16">
+            <h2 class="section-title centered">Top 5 Características</h2>
+
+            <div class="bg-white p-6 rounded-3xl shadow-lg">
+                <ol id="top5-container" class="space-y-3 list-decimal list-inside text-main-text"></ol>
+            </div>
+        </section>
+
+        <!-- LINHA DO TEMPO -->
+        <section id="retrospectiva" class="mb-16">
+            <h2 class="section-title centered">Linha do Tempo</h2>
+            <div class="relative pl-6">
+                <div class="absolute left-[11px] top-0 bottom-0 w-1 bg-lilac"></div>
+                <div id="timeline-container"></div>
+            </div>
+        </section>
+
+        <!-- GALERIA -->
+        <section id="galeria" class="mb-16">
+            <h2 class="section-title centered">Galeria de Vibes</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="sticker-frame p-4 rounded-lg text-center bg-pink-100"><span class="text-5xl">🌈</span><p>Um Arco-Íris</p></div>
+                <div class="sticker-frame p-4 rounded-lg text-center bg-blue-100"><span class="text-5xl">🤪</span><p>Momentos Doidinhos</p></div>
+                <div class="sticker-frame p-4 rounded-lg text-center bg-yellow-100"><span class="text-5xl">☀️</span><p>Dias de Sol</p></div>
+                <div class="sticker-frame p-4 rounded-lg text-center bg-lilac"><span class="text-5xl">☁️</span><p>A sua Nuvem</p></div>
+            </div>
+        </section>
+
+        <!-- MENSAGEM -->
+        <section id="mensagem" class="mb-16">
+            <div class="p-8 rounded-3xl bg-pink-300/30 border-4 border-pink-400 shadow-xl">
+                <h2 class="section-title pink">Mensagem Especial</h2>
+                <blockquote class="text-xl italic">
+                    "Helô, obrigado por ser essa pessoa leve, divertida e cheia de brilho próprio."
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- EXTRAS -->
+        <section id="extras" class="mb-16">
+            <h2 class="section-title centered">Extras e Conquistas!</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <div class="extra-card yellow">
+                    <span class="text-4xl mb-2">🏅</span>
+                    <p class="font-bold text-lg">Conquista: Riu todo dia</p>
+                    <p class="text-sm">Humor 100% do tempo.</p>
+                </div>
+
+                <div class="extra-card pink">
+                    <span class="text-4xl mb-2">🏆</span>
+                    <p class="font-bold text-lg">Ranking: Mais Espontânea</p>
+                    <p class="text-sm">Dona dos momentos aleatórios!</p>
+                </div>
+
+                <div class="extra-card blue">
+                    <button id="secret-button" class="secret-btn">Frase Secreta 💡</button>
+                    <p class="text-xs text-gray-500 mt-2">Clique para revelar</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-8 border-t mt-12">
+        <p class="text-gray-500 text-sm">Criado especialmente para você ❤️</p>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

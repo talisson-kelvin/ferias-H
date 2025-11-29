@@ -1,0 +1,184 @@
+/* ============================= */
+/* === RESET & BASE STYLES === */
+/* ============================= */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0c0f1a;
+    color: #c201a8;
+    overflow-x: hidden;
+}
+
+/* Remove highlight em mobile */
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* ============================= */
+/* ===== CUSTOM COLORS ======== */
+/* ============================= */
+
+.text-main-text { color: #cc0b55; }
+
+.pink { color: #ec4899; }
+.blue { color: #3b82f6; }
+.yellow { color: #facc15; }
+.lilac { color: #c084fc; }
+
+/* ============================= */
+/* ==== SECTIONS & TITLES ===== */
+/* ============================= */
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.section-title.centered {
+    text-align: center;
+}
+
+.sub-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+/* ============================= */
+/* ========= MENU ============== */
+/* ============================= */
+
+.menu-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    border: 2px solid transparent;
+    transition: 0.25s;
+}
+
+.menu-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.menu-btn.pink { background: #ec489933; border-color: #ec4899; }
+.menu-btn.blue { background: #3b82f633; border-color: #3b82f6; }
+.menu-btn.yellow { background: #facc1533; border-color: #facc15; }
+.menu-btn.lilac { background: #c084fc33; border-color: #c084fc; }
+
+/* ============================= */
+/* ====== INTRO SCREEN ========= */
+/* ============================= */
+
+.intro-bg {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top, #1a1c2e, #0a0c14);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 50;
+}
+
+#dialogue-text {
+    min-height: 70px;
+}
+
+/* ============================= */
+/* ======= MAIN CONTAINER ===== */
+/* ============================= */
+
+.container-main {
+    background: linear-gradient(#111322, #0d0f18);
+    transition: opacity 0.7s ease;
+}
+
+/* ============================= */
+/* ====== CARDS & BOXES ======= */
+/* ============================= */
+
+.rounded-card {
+    background: rgba(255,255,255,0.05);
+    border: 2px solid rgba(255,255,255,0.1);
+    padding: 1.3rem;
+    border-radius: 1.5rem;
+    backdrop-filter: blur(4px);
+}
+
+.sticker-frame {
+    border: 2px dashed rgba(255, 255, 255, 0.25);
+}
+
+.bounce-hover:hover {
+    transform: translateY(-3px);
+    transition: 0.2s;
+}
+
+/* ============================= */
+/* ====== MOMENT CARDS ======== */
+/* ============================= */
+
+.moment-card {
+    background: rgb(255, 255, 255);
+    padding: 1.3rem;
+    border-radius: 1.3rem;
+    color: #333;
+    border-left: 6px solid #ec4899;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ============================= */
+/* ======== TIMELINE ========== */
+/* ============================= */
+
+.timeline-item {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.timeline-dot {
+    width: 16px;
+    height: 16px;
+    background: #c084fc;
+    border-radius: 50%;
+    position: absolute;
+    left: -2px;
+    top: 0.3rem;
+}
+
+/* ============================= */
+/* ========= EXTRAS =========== */
+/* ============================= */
+
+.extra-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    text-align: center;
+    color: #111;
+    border-bottom: 4px solid;
+}
+
+.extra-card.yellow { border-color: #facc15; }
+.extra-card.pink { border-color: #ec4899; }
+.extra-card.blue { border-color: #3b82f6; }
+
+.secret-btn {
+    background: #ef4444;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.secret-btn:hover {
+    transform: scale(1.05);
+}
+
+/* ============================= */
+/* ======== FUN EFFECTS ======= */
+/* ============================= */
+
