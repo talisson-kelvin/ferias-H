@@ -68,7 +68,7 @@ tags.forEach(tag => {
 /* ===================================== */
 
 const moments = [
-    { emoji: "🌙", text: "Nossas conversas aleatórias às madrugadas." },
+    { emoji: "🌙", text: "Nossas conversas aleatórias (andr..)" },
     { emoji: "🤣", text: "As risadas que começam por nada e viram tudo." },
     { emoji: "💬", text: "Mensagens que mudaram meu dia sem você saber." },
     { emoji: "☕", text: "Compartilhar coisas bobas e profundas ao mesmo tempo." }
@@ -178,3 +178,4 @@ secretButton.addEventListener("click", () => {
     console.log("%c\"O mundo fica mais leve quando você aparece.\"", "color: #ff77c5; font-size: 16px;");
     alert("O mundo fica mais leve quando você aparece.\"", "color: #ff77c5; font-size: 16px;")
 });
+
